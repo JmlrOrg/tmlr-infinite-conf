@@ -165,7 +165,60 @@
             <div class="col-sm-12">
                 <div style="max-width: 1500px; margin:auto; border">
                     <div class="grid-displaycards">
-                        <div class="displaycards touchup-date" id="event-GMPy1cDgml">
+                        <div class="displaycards touchup-date" id="event-nI7pWmkft9">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/nI7pWmkft9.html">Biologically grounded locality priors close the data gap for vision transformers in neural prediction</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Matteo Farina &middot; Pietro Zamberlan &middot; Arno Onken &middot; Ulisse Ferrari</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-nI7pWmkft9"></div>
+
+    <a href="paper_pages/nI7pWmkft9.html">
+        <img src="https://img.youtube.com/vi/k2yGrMIZKfk/0.jpg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-nI7pWmkft9" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-nI7pWmkft9" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-nI7pWmkft9">
+                Abstract <i id="caret-nI7pWmkft9" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-nI7pWmkft9">
+        <div class="abstract-display">
+            <p>In computer vision, transformers have largely replaced convolutional networks, but not in
+neuroscience: vision transformers predict mouse V1 responses well only when trained on
+thousands of neurons. With no built-in locality, they must learn from data where each
+neuron looks. Electrophysiological experiments now commonly record from tens of neurons,
+with a few thousand stimuli, two orders of magnitude below the scale at which transformers
+are typically trained; with this little data, a transformer that sees the whole image tends
+to overfit, and convolutional neural networks and Gaussian processes perform better. We
+address this problem in the retina by restricting what the transformer sees: for each neuron, a
+differentiable crop keeps only the image features inside a small circle centered on its receptive
+field, O(r2 ) tokens for a radius r rather than the whole image, and a transformer, shared by
+all neurons, processes them. We call this model circular receptive-field vision transformer
+(CiRF-ViT) and test it on multi-electrode-array recordings of 41 mouse and 49 salamander
+retinal ganglion cells. Against CNN and Gaussian-process baselines, and a plain vision
+transformer with the same core that sees the whole image, CiRF-ViT reaches the highest
+mean noise-corrected correlation on both datasets (0.89 on mouse, 0.93 on salamander). We
+also tested the models with the local spike-triggered average (LSTA), the measured change
+of a cell’s response to small changes of a natural image, which for a model is the gradient of
+its response with respect to the image. For some cells, the LSTA shows a polarity inversion:
+around some images the cell responds like an ON cell and around others like an OFF cell.
+CiRF-ViT, never trained on this measure, reproduces this polarity inversion, which a linear-
+nonlinear model cannot capture by construction, and agrees with the measured LSTA as well
+as the baselines do. A biologically grounded, per-neuron locality prior is therefore enough
+to make transformers competitive for retinal response prediction well below their usual data
+scale.</p>
+        </div>
+    </div>
+</div>
+
+<div class="displaycards touchup-date" id="event-GMPy1cDgml">
     <div style="width:80%;margin:auto;">
         <a class="small-title" href="paper_pages/GMPy1cDgml.html">Coachable Agents for Interactive Gameplay</a>
     </div>
@@ -315,6 +368,36 @@
     </div>
 </div>
 
+<div class="displaycards touchup-date" id="event-OKx9Vw9nZM">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/OKx9Vw9nZM.html">SAPIENT: Continual Test-time Adaptation via Lightweight plug-and-play Adapters</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Dhanajit Brahma &middot; Abhinav Joshi &middot; Ashutosh Modi &middot; Piyush Rai</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-OKx9Vw9nZM"></div>
+
+    <a href="paper_pages/OKx9Vw9nZM.html">
+        <img src="https://img.youtube.com/vi/7BFad3zYDu8/0.jpg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-OKx9Vw9nZM" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-OKx9Vw9nZM" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-OKx9Vw9nZM">
+                Abstract <i id="caret-OKx9Vw9nZM" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-OKx9Vw9nZM">
+        <div class="abstract-display">
+            <p>Continual test-time adaptation (TTA) is the problem of adapting a pre-trained source model while it predicts, in a single pass over a stream of test samples from a non-stationary distribution, while not forgetting the knowledge acquired from earlier domains. Existing continual TTA methods either make unsupervised test-time updates to the entire model, which can be expensive and prone to forgetting, or do so by keeping the base model frozen and adding a small number of learnable adapter modules for better time/memory efficiency and mitigating forgetting. While such adapter-based methods fall within the broader family of parameter-efficient fine-tuning (PEFT) techniques, which PEFT parameterization is the right one for the unsupervised, source-free, continual TTA setting has remained an open question, which we analyze and position in this work. We present SAPIENT (continual teSt-time adaPtation vIa lightwEight plug-aNd-play adapTers), a parameter-efficient adapter based approach which not only offers the usual benefits of the adapter based continual TTA methods, but offers additional key benefits, such as (1) its simple plug-and-play design integrates with various continual TTA losses, making our approach complementary to existing continual TTA methods and improving their knowledge retention, (2) it does not require access to the source domain data, unlike recent adapter based continual TTA methods, and (3) it admits a Bayesian extension that estimates the uncertainty in the adapter weights and yields more robust predictions. Through extensive experiments on a segmentation task and four classification tasks for continual TTA, including comparisons with recent continual TTA methods such as SANTA, RMT, ViDA, Continual-MAE, and parameter-selective approaches, we demonstrate that, with substantially (∼90%) fewer trainable parameters than full-model adaptation in our main experiments, our method achieves competitive or better performance compared to the evaluated continual TTA baselines, resulting in efficient and robust adaptation at test-time.</p>
+        </div>
+    </div>
+</div>
+
 <div class="displaycards touchup-date" id="event-ixDBhyLgWs">
     <div style="width:80%;margin:auto;">
         <a class="small-title" href="paper_pages/ixDBhyLgWs.html">To Freeze or Not to Freeze? Memory-Constrained End-to-End Training for Whole-Slide Image Classification in Histopathology</a>
@@ -401,6 +484,42 @@
     <div class="collapse" id="collapse-event-abstract-b0yKEdAXEr">
         <div class="abstract-display">
             <p>Agents now complete multi-step tasks against verifiable goals, and egocentric perception resolves user intent with high reported accuracy. What remains unmodeled is the decision of when to act unprompted. We survey intervention timing for always-on assistants (smart glasses, MR headsets, ambient copilots) around a single decision rule, intervene iff the expected benefit of acting exceeds the expected cost of interrupting, and organize the literature into five layers: signals, decision, action, memory, and evaluation. We reconnect two lineages that have proceeded almost without citing each other: the 1999-2017 interruptibility literature, which formalized interruption cost rigorously but had no capable actor, and the 2024-2026 proactive-agent wave, which has actors but rediscovers the cost term only in fragments (false-alarm pricing, cognitive load, social violation, compute) that no work unifies. We argue that evaluation is the gating layer. Mobile health already learns intervention timing online by randomizing decision points against a validated proximal outcome; open-world assistance has no analogous outcome, so a reinforcement-learning objective for proactivity has no shared, validated reward to train against. We therefore propose the design of a benchmark for open-world intervention timing with an explicit cost term, machine-score its metric suite over 131.5 hours of seeded labels to show it separates the reference policies, and assemble a reference architecture for the priced decision from surveyed components. Six open problems close the survey.</p>
+        </div>
+    </div>
+</div>
+
+<div class="displaycards touchup-date" id="event-4h8YJsubM1">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/4h8YJsubM1.html">From Intrinsic Quantization Difficulty to Ranking-Aware Distillation for Low-Bit Multimodal Retrieval</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Leiyue Chen &middot; Hao Chen</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-4h8YJsubM1"></div>
+
+    <a href="paper_pages/4h8YJsubM1.html">
+        <img src="https://img.youtube.com/vi/NEJb3mDnCqY/0.jpg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-4h8YJsubM1" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-4h8YJsubM1" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-4h8YJsubM1">
+                Abstract <i id="caret-4h8YJsubM1" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-4h8YJsubM1">
+        <div class="abstract-display">
+            <p>Low-bit quantization is standard for large-scale retrieval, where the canonical pointwise distillation baseline, Mean Squared Error (MSE), preserves embedding geometry but not retrieval ranking.
+
+We formalize Intrinsic Quantization Difficulty (IQD): under a fixed bit budget, per-sample ranking degradation varies by up to $21.3\times$, and among the nine predictors tested, no static float-space predictor tracks it reliably across regimes; an online contrastive loss gap already available during training does.
+
+From this we derive Ranking-Aware Distillation (RAD): replace MSE with a KL divergence on similarity distributions, which preserves pairwise margins in the zero-divergence limit and controls softmax probability-mass drift at finite divergence. RAD is the dominant empirical factor, is statistically significant in the principal comparisons, wins most settings ($+11.7$ R@1 on image), and transfers zero-shot across domains. On top of RAD, online difficulty weighting (ODARD) adds conditional gains on image retrieval and is treated as a dataset-dependent extension.
+
+At $16$--$32\times$ compression and up to $83\times$ faster CPU search, the method matches or exceeds the Base+PTQ float16 reference.</p>
         </div>
     </div>
 </div>
