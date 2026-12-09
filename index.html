@@ -248,6 +248,36 @@ scale.</p>
     </div>
 </div>
 
+<div class="displaycards touchup-date" id="event-tp81dokvO9">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/tp81dokvO9.html">WebOperator: Action-Aware Tree Search for Autonomous Agents in Web Environment</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Mahir Labib Dihan &middot; Tanzima Hashem &middot; Mohammed Eunus Ali &middot; Md Rizwan Parvez</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-tp81dokvO9"></div>
+
+    <a href="paper_pages/tp81dokvO9.html">
+        <img src="https://img.youtube.com/vi/VMyfHB1PMBA/0.jpg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-tp81dokvO9" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-tp81dokvO9" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-tp81dokvO9">
+                Abstract <i id="caret-tp81dokvO9" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-tp81dokvO9">
+        <div class="abstract-display">
+            <p>LLM-based agents often operate in a greedy, step-by-step manner, selecting actions solely based on the current observation without considering long-term consequences or alternative paths. This lack of foresight is particularly problematic in web environments, which are only partially observable-limited to browser-visible content (e.g., DOM and UI elements)-where a single misstep often requires complex and brittle navigation to undo. Without an explicit backtracking mechanism, agents struggle to correct errors or systematically explore alternative paths. Tree-search methods provide a principled framework for such structured exploration, but applying them to the web introduces two challenges: replaying an action sequence may not reconstruct the same page, and some actions may irreversibly change the website. To address these challenges, we introduce WebOperator, a tree-search framework that enables validated backtracking and strategic exploration. Our method incorporates a best-first search strategy that ranks actions by both reward and reversibility, along with a robust backtracking mechanism that verifies reconstructed pages before continuing from them. It prioritizes reversible actions, postpones potentially irreversible ones, and discards earlier branches after a persistent change. Experiments on WebArena and WebVoyager demonstrate the effectiveness of the framework. On WebArena, it achieves 54.6% task success with gpt-4o, outperforming all prior tree-search methods using the same backbone. Controlled ablations show that naive tree search can reduce performance, whereas deferring potentially irreversible actions and validating backtracking make corrective search effective. We further introduce WebReplayBench, a web environment that records which actions actually change the website's state, to evaluate whether WebOperator detects irreversible actions and avoids repeating them during backtracking. All our resources are open-sourced at https://mahirlabibdihan.github.io/WebOperator/.</p>
+        </div>
+    </div>
+</div>
+
 <div class="displaycards touchup-date" id="event-GMPy1cDgml">
     <div style="width:80%;margin:auto;">
         <a class="small-title" href="paper_pages/GMPy1cDgml.html">Coachable Agents for Interactive Gameplay</a>
@@ -1017,6 +1047,36 @@ The code for the experiments is available online.</p>
     <div class="collapse" id="collapse-event-abstract-wBagHznSw7">
         <div class="abstract-display">
             <p>Concept Bottleneck Models (CBMs) enhance the interpretability of deep neural networks by aligning the features extracted from images with human-interpretable concepts. However, existing CBMs rely on a linear classifier, which not only restricts them to a fixed set of predefined classes, but also allows the model to bypass concept activations and compensate with non-concept predictive cues. In this paper, we propose Multimodal Concept Bottleneck Model (MM-CBM) to address these issues and extend CBMs into CLIP structure. MM-CBM utilizes dual Concept Bottleneck Layers (CBLs) to align both the image and text embeddings into interpretable features. This allows us to perform new vision tasks like zero-shot classification or image retrieval in an interpretable way. Compared to existing methods, MM-CBM achieves 23.28% accuracy improvement on average across four standard benchmarks. Our method maintains competitive performance compared with black-box CLIP while offering interpretability. Under classification tasks, MM-CBM achieves average accuracy gaps of 3.94% in the target-dataset adaptation setting and 9.84% in the zero-shot transfer setting. Under image-text retrieval tasks, it achieves an average gap of 2.48% for image retrieval and 9.22% for text retrieval.</p>
+        </div>
+    </div>
+</div>
+
+<div class="displaycards touchup-date" id="event-U3EjlNgyk8">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/U3EjlNgyk8.html">Networked Communication for Decentralised Agents in Mean-Field Games</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Patrick Benjamin &middot; Alessandro Abate</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-U3EjlNgyk8"></div>
+
+    <a href="paper_pages/U3EjlNgyk8.html">
+        <img src="https://img.youtube.com/vi/lGchGtmbyYk/0.jpg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-U3EjlNgyk8" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-U3EjlNgyk8" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-U3EjlNgyk8">
+                Abstract <i id="caret-U3EjlNgyk8" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-U3EjlNgyk8">
+        <div class="abstract-display">
+            <p>Methods like multi-agent reinforcement learning struggle to scale with growing population size. Mean-field games (MFGs) are a game-theoretic approach that can circumvent this by finding a solution for an abstract infinite population, which can then be used as an approximate solution for the $N$-agent problem. However, classical MFG algorithms usually only work under restrictive conditions. We address this by introducing networked communication to MFGs, focusing on settings that use a single, non-episodic run of $N$ decentralised agents to simulate the infinite population, as is likely most reasonable in real-world deployments. Within this regime we situate our proposed networked algorithm against two pre-existing learning architectures - centralised and independent, which differ in how the $N$ agents share information during learning - and prove that the sample guarantees of our networked algorithm lie between those of these alternatives, with the exact position determined by the network structure and the number of communication rounds. These sample guarantees do not, however, translate into practical convergence times for any of the three theoretical algorithms. We thus contribute practical enhancements to all three algorithms, allowing us to present their first empirical demonstrations.  We then show that in practical settings where the theoretical hyperparameters are not observed, giving fewer loops but poorer estimation of the Q-function, our communication scheme still respects the earlier theoretical ordering: under matched hyperparameters it considerably accelerates learning over the independent algorithm (which shows little improvement in reward within the training budget), and often performs comparably to the centralised algorithm while removing the latter's restrictive assumption. We provide ablations and additional studies showing that our networked approach is also more robust than both alternatives to update failures and to changes in population size.</p>
         </div>
     </div>
 </div>
@@ -2258,6 +2318,36 @@ All four criteria fit a common design template: specify the criterion’s feasib
     <div class="collapse" id="collapse-event-abstract-FdXB4u27LD">
         <div class="abstract-display">
             <p>In a controlled fixed-budget study of linear attention decay mechanisms, we find that the delta rule is the largest observed factor under our protocol. We evaluate seven linear-attention variants plus a standard softmax baseline on two datasets (TinyStories, WikiText-103) with 3 random seeds each at both 18M and 125M parameters, and 5 variants at 42M on TinyStories. The data-independent subset, where decay gates are learned parameters rather than token-conditioned functions, forms a complete 2×2 comparison over granularity (scalar vs. channel-wise) and delta rule (absent vs. present), while the data-dependent variants provide additional controlled pairwise comparisons. We measure the delta rule's dominance by rank separation and loss gaps: all delta-rule variants (ranks 1–4) beat every model without a delta-rule write, including the softmax baseline (ranks 5–8), at 18M and 125M on both datasets; at 125M the worst delta variant beats the best model without a delta-rule write by 0.057 nats on TinyStories and 0.072 on WikiText-103 (0.217 versus softmax). A *granularity×delta interaction* provides the second key finding at 18M on both datasets: channel-wise decay hurts without the delta rule but helps with it. At 125M the picture is dataset-dependent: on TinyStories granularity effects fall below cross-seed variability, while on WikiText-103 channel-wise decay retains a robust benefit within delta (−0.036 ± 0.003, every seed) and the non-delta penalty falls within seed-to-seed variability — so the collapse of granularity effects is specific to TinyStories rather than a general property of 125M scale, consistent with dataset saturation. Within the top-4 delta variants, data-independent *StaticChannelDelta* leads at 18M on both datasets, while at 125M the top two are not robustly ordered (KDA ahead on TinyStories, StaticChannelDelta on WikiText-103, each within seed-to-seed variability).</p>
+        </div>
+    </div>
+</div>
+
+<div class="displaycards touchup-date" id="event-xMm7MPT7yL">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/xMm7MPT7yL.html">CAReFuseNet: Cross Attention Fusion Network for Referring Camouflaged Object Detection</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Sekhar Mandalaparthi &middot; Arup Dasgupta &middot; Anirban Chakraborty</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-xMm7MPT7yL"></div>
+
+    <a href="paper_pages/xMm7MPT7yL.html">
+        <img src="https://img.youtube.com/vi/meDjIft8ikc/0.jpg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-xMm7MPT7yL" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-xMm7MPT7yL" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-xMm7MPT7yL">
+                Abstract <i id="caret-xMm7MPT7yL" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-xMm7MPT7yL">
+        <div class="abstract-display">
+            <p>The Referring Camouflaged Object Detection (Ref-COD) task aims to generate a binary segmentation mask to detect camouflaged objects of a specified category in an image, guided by reference image(s) containing salient example(s) of the target object of the same category. With only a few methods (e.g., R2CNet and UAT) proposed to date, Ref-COD remains challenging due to the similarity of camouflaged objects to their backgrounds and substantial feature gaps with salient references. At the same time, recent state-of-the-art approaches often rely on heavy transformer-based encoder–decoder stacks or large frozen vision backbones, resulting in substantial parameter footprints that hinder efficient deployment. This work proposes `CAReFuseNet’, a novel framework featuring a cross-attention based reference feature fusion module that effectively extracts reference-conditioned feature representations from camouflaged images while targeting parameter efficiency. The proposed CAReFuse module leverages global interactions between reference and camouflaged image features via cross-attention, but constrains all fusion and decoding operations to a lower-dimensional feature space and employs a lightweight convolutional decoder. Combined with a frozen Ref-Image Encoder, this design yields a compact Ref-COD model without sacrificing accuracy. Extensive experiments on the R2C7K dataset show that our method outperforms existing methods while using significantly fewer parameters. Further evaluations across multiple backbone architectures, including Swin Transformer, ConvNeXt, EfficientNet, and ResNet, demonstrate that the proposed reference feature fusion module provides a general and parameter-efficient building block for the referring camouflaged object detection task.</p>
         </div>
     </div>
 </div>
