@@ -958,6 +958,42 @@ Our empirical results on large-scale architectures, including ViT-B16 and DeBERT
     </div>
 </div>
 
+<div class="displaycards touchup-date" id="event-rbj6jsUJtR">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/rbj6jsUJtR.html">Beyond Independent Optimization: Compression, MoE Routing, and Quantization Interactions in Multimodal Edge Intelligence</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Jay Gor &middot; Karm Dave &middot; Akshita Abrol &middot; Rajesh Gupta &middot; Sudeep Tanwar &middot; Zhengkui Wang</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-rbj6jsUJtR"></div>
+
+    <a href="paper_pages/rbj6jsUJtR.html">
+        <img src="https://img.youtube.com/vi/Ps9V_uKdVrQ/0.jpg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-rbj6jsUJtR" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-rbj6jsUJtR" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-rbj6jsUJtR">
+                Abstract <i id="caret-rbj6jsUJtR" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-rbj6jsUJtR">
+        <div class="abstract-display">
+            <p>Large vision-language models, multimodal large language models, and sparse Mixture-of-Experts architectures are increasingly constrained not only by model quality, but by the cost of moving, storing, routing, and quantizing multimodal representations under tight latency, memory, and energy budgets.  This paper reviews more than one hundred recent works on efficient multimodal intelligence across five interconnected themes: visual token redundancy and compression, token management in multimodal LLMs and video, KV-cache optimisation for long-context inference, MoE routing with quantization and high-throughput serving, and edge deployment with hardware-aware benchmarking.
+
+The central argument is that these techniques should not be evaluated in isolation. We organise their potential dependencies through a cross-stage framework and distinguish relationships supported by direct evidence from those supported only by indirect evidence or remaining as open questions. Existing studies show that low-bit quantization can alter MoE routing. Our controlled ScienceQA evaluations on DeepSeek-VL2-Tiny and InternVL3.5-30B-A3B, extended to Qwen3.5-35B-A3B and Qwen3.5-122B-A10B on ScienceQA, MMMU-Pro, and MathVista, show that visual-token pruning changes expert assignments among retained tokens. Across the tested pruning budgets, L2 selection consistently produces lower routing change than random selection, but this ordering does not consistently translate into higher task accuracy. Other interactions involving cache management and hardware behaviour remain inferences or open hypotheses.
+
+To complement the literature synthesis, we conduct two empirical studies. The first measures routing changes under visual-token pruning. The second introduces Temporal Routing Consistency (TRC), a diagnostic for expert-assignment overlap across adjacent visual inputs, and validates it against sequence-order and clip-coherence controls on DeepSeek-VL2-Tiny and InternVL3.5-30B-A3B. TRC responds in the expected direction for both models, but natural variation in TRC does not show a reliable association with answer correctness in either evaluated sample.
+
+Beyond cataloguing methods, the survey synthesizes the design tensions that shape deployable multimodal systems, including accuracy versus token budget, static versus content-adaptive compression, sparse routing efficiency versus expert collapse, low-bit serving versus modality-specific degradation, and benchmark convenience versus end-to-end edge realism. The paper highlights the need to evaluate not only individual efficiency techniques, but also how interventions at one stage can alter downstream model behaviour.</p>
+        </div>
+    </div>
+</div>
+
 <div class="displaycards touchup-date" id="event-RfAEAWk48M">
     <div style="width:80%;margin:auto;">
         <a class="small-title" href="paper_pages/RfAEAWk48M.html">Markovian ODE-guided scoring can assess the quality of offline reasoning traces in language models</a>
@@ -1441,6 +1477,36 @@ Code is available at https://github.com/nishattasnim15215/Wavenumber-Resolved-Sp
     <div class="collapse" id="collapse-event-abstract-aWVG2rN4OV">
         <div class="abstract-display">
             <p>Large Vision Models (LVMs) are emerging tools for transferring cross-modal knowledge to time series, but their potential for this domain is not yet fully understood. This work addresses the gap by investigating LVMs for both high-level (classification) and low-level (forecasting) time series tasks. Our aim is not only to assess whether LVMs can succeed, but also to reveal why they succeed or fall short. Through a comparative benchmark covering four representative LVMs, eight imaging methods, 18 datasets, and 21 baselines, we identify the strengths and limitations of the foundational LVMs, as well as effective strategies for adapting them to time series modeling. Our findings indicate that while the LVMs are effective for time series classification, they face notable challenges in forecasting. In particular, the best-performing LVM-based forecaster is limited to specific model types and imaging methods, exhibits biases toward periodic components in time series, and struggles to leverage long look-back windows. We hope our findings will serve as both a cornerstone and a practical guide for advancing future research on LVM- and multimodal-based solutions for different time series tasks. The code is available at https://github.com/D2I-Group/img2signal.</p>
+        </div>
+    </div>
+</div>
+
+<div class="displaycards touchup-date" id="event-vlzqdDvDcu">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/vlzqdDvDcu.html">T-CLIP: Enabling Thermal Perception for Contrastive Language-Image Pretraining</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Tayeba Qazi &middot; Ayush Maheshwari &middot; Prerana Mukherjee &middot; Brejesh Lall</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-vlzqdDvDcu"></div>
+
+    <a href="paper_pages/vlzqdDvDcu.html">
+        <img src="https://img.youtube.com/vi/NwMGD_dLOY8/0.jpg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-vlzqdDvDcu" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-vlzqdDvDcu" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-vlzqdDvDcu">
+                Abstract <i id="caret-vlzqdDvDcu" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-vlzqdDvDcu">
+        <div class="abstract-display">
+            <p>Thermal imaging offers a powerful alternative to visible-spectrum vision under challenging conditions such as low illumination and adverse weather, yet foundational vision-language models like CLIP exhibit limited alignment between thermal images and textual descriptions, revealing a fundamental thermal perception gap. We identify three major challenges, namely the scarcity of captioned thermal datasets, the limited ability of standard VLMs to capture thermal-appearance characteristics, and a representational challenge in which global scene context and object-level thermal appearance are not effectively optimized together within a single low-rank adapter. To address these challenges, we introduce IR-Cap, an RGB-conditioned thermal captioning pipeline and dataset providing complementary global and fine-grained thermal descriptions across three public benchmarks, with caption quality assessed through human evaluation. We further propose T-CLIP, a decoupled dual-LoRA framework that independently adapts CLIP to capture scene-level thermal context and object-level apparent thermal signatures. T-CLIP achieves consistent improvements over baseline methods in cross-modal retrieval across three thermal benchmarks. Finally, we provide an exploratory demonstration of its applicability to text-conditioned thermal image generation.</p>
         </div>
     </div>
 </div>
