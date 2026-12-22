@@ -488,6 +488,36 @@ scale.</p>
     </div>
 </div>
 
+<div class="displaycards touchup-date" id="event-8562XUx3h9">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/8562XUx3h9.html">MV-SAM: Geometry-aware Multi-view Promptable Segmentation using Pointmap Guidance</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Yoonwoo Jeong &middot; Cheng Sun &middot; Yu-Chiang Frank Wang &middot; Minsu Cho &middot; Jaesung Choe</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-8562XUx3h9"></div>
+
+    <a href="paper_pages/8562XUx3h9.html">
+        <img src="tmlr_logo.jpeg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-8562XUx3h9" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-8562XUx3h9" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-8562XUx3h9">
+                Abstract <i id="caret-8562XUx3h9" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-8562XUx3h9">
+        <div class="abstract-display">
+            <p>Promptable video segmentation has seen rapid progress, yet existing methods largely lack explicit 3D awareness, often yielding masks that are inconsistent across viewpoints. Methods that explicitly enforce multi-view consistency, in turn, typically rely on costly per-scene optimization. We introduce MV-SAM, a geometry-aware multi-view segmentation framework that leverages pointmaps predicted by feed-forward visual geometry models. By exploiting the pixel-to-point correspondence encoded in these pointmaps, MV-SAM grounds 2D interactions in 3D geometry and produces view-consistent masks via 3D positional embeddings. Extensive experiments demonstrate that MV-SAM outperforms both video-based baselines and per-scene optimization approaches, all without any scene-specific optimization.</p>
+        </div>
+    </div>
+</div>
+
 <div class="displaycards touchup-date" id="event-HoQBaPXhKk">
     <div style="width:80%;margin:auto;">
         <a class="small-title" href="paper_pages/HoQBaPXhKk.html">Test-Time Scaling of Text-to-Image Flow Matching Models with Noise-Rejuvenated Sequential Monte Carlo</a>
@@ -2571,6 +2601,36 @@ Furthermore, we survey emerging frontiers such as discrete and non-Euclidean act
             <p>When a recurrent network iteratively refines its predictions, is the performance gain driven primarily by generic temporal integration, or does it depend on the specific geometry of the model's own prior output? To resolve this, we dissect a minimal 35-neuron recurrent network with controlled feedback interventions. Recurrent-specific gain is isolated by two contrasts that do not depend on the convergence-sensitive variable-noise residual: static repeated input, where any deterministic stateless aggregator yields zero gain by construction, and a 120k-parameter MNIST extension where the recurrent loop retains a small but reliable residual. Under variable noise a loop−ensemble residual is additionally present at low-to-moderate noise but is convergence-dependent (reported descriptively), with the no-feedback within-network ensemble matching or nominally exceeding the loop at high noise.
 Testing feedback-source dependence directly, we replace self-generated feedback with structurally valid output from an independently trained clone. This consistently degrades performance relative to self-feedback at all tested scales. At the minimal scale, clone feedback drops accuracy below the no-feedback baseline — a scale-bounded fake-mirror inversion (robust under static input; marginal under variable noise). This absolute-harm penalty is scale-dependent in both regimes: under variable noise it transitions to a net-positive but still suboptimal signal at the larger tested widths and on MNIST, while under static input it attenuates toward near-neutral at the larger widths; coordinate-shuffled feedback by contrast is harmful at every tested scale.
 Progressively stronger static aligners recover the clone-feedback loss essentially fully under static input but plateau near ~85% under variable noise, indicating that static open-loop mapping does not fully restore closed-loop compatibility across the aligner capacities we evaluated. A relative condition-number analysis does not separate the evaluated feedback-source conditions. Together, these results characterize feedback-geometry compatibility: an empirical relation between a recurrent receiver and the geometry of its self-generated feedback that is not captured by generic temporal integration alone.</p>
+        </div>
+    </div>
+</div>
+
+<div class="displaycards touchup-date" id="event-9JEX8ZEkVK">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/9JEX8ZEkVK.html">Scalable and Accurate CP Decomposition using Khatri-Rao Volume Sampling</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Gopal Chamarthi &middot; Adarsh Patel &middot; Rameshwar Pratap</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-9JEX8ZEkVK"></div>
+
+    <a href="paper_pages/9JEX8ZEkVK.html">
+        <img src="https://img.youtube.com/vi/P8IgxQccCNg/0.jpg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-9JEX8ZEkVK" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-9JEX8ZEkVK" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-9JEX8ZEkVK">
+                Abstract <i id="caret-9JEX8ZEkVK" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-9JEX8ZEkVK">
+        <div class="abstract-display">
+            <p>CP decomposition is a popular tool for analyzing the large volumes of multi-modal data, generated in diverse applications ranging from analytical chemistry to modern computer vision. Despite being the workhorse algorithm for CP decomposition, the alternating least-squares (ALS) is computationally intensive. This is attributed to the high dimensionality of the underlying Khatri-Rao product regression problem in each iteration. This work proposes a fast sampling based approach, called Khatri-Rao volume sampling (KRVS) to efficiently solve Khatri-Rao product regression problem. The proposed KRVS based solution is an unbiased estimate, and achieves $(1+\epsilon)$ relative error approximation of the optimal least-squares solution. The unbiased estimation property of KRVS is particularly useful in several real-world applications like model-averaging, as empirically demonstrated in our experiments, and could be further exploited in distributed memory implementations. Building on the results of KRVS, a fast and accurate sampling based algorithm called CP-KRVS is proposed for CP decomposition. Theoretical and numerical analysis reveals that the proposed KRVS approach achieves a comparable accuracy, at faster runtime than exact leverage score sampling. Further, KRVS approach has higher accuracy, at slightly slower runtime than implicit leverage score sampling. At higher sample sizes, the KRVS based solution approximately converges with the optimal least-squares and ALS based solutions for Khatri–Rao product regression and CP decomposition, respectively, while achieving a faster runtime.</p>
         </div>
     </div>
 </div>
