@@ -1078,6 +1078,37 @@ Our empirical results on large-scale architectures, including ViT-B16 and DeBERT
     </div>
 </div>
 
+<div class="displaycards touchup-date" id="event-GF9wFsdCqn">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/GF9wFsdCqn.html">DivAS: Interactive 3D Segmentation via Depth-Gated Voxel Aggregation</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Ayush Pande &middot; Mayank Vatsa</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-GF9wFsdCqn"></div>
+
+    <a href="paper_pages/GF9wFsdCqn.html">
+        <img src="https://img.youtube.com/vi/Gxu00MmPP9g/0.jpg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-GF9wFsdCqn" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-GF9wFsdCqn" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-GF9wFsdCqn">
+                Abstract <i id="caret-GF9wFsdCqn" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-GF9wFsdCqn">
+        <div class="abstract-display">
+            <p>Interactive 3D segmentation of a reconstructed scene need not require a segmentation-specific optimization loop on top of the reconstruction. We observe that the recipe for lifting 2D foundation-model masks into 3D can be shared across scene representations. The recipe prompts a few views, refines the resulting masks with rendered depth, and fuses the multi-view evidence into a voxel grid. What differs between representations is how each stage is realized on the native primitives. The differences lie in the rendered depth, the occupancy prior that gates fusion, and the mapping of the result back onto the scene. We present DivAS (Depth-gated Interactive Voxel Aggregation for Segmentation), an interactive framework that works on an already reconstructed scene. Beyond that reconstruction, it adds no per-scene segmentation training and no per-object optimization. DivAS shares one interaction-and-fusion skeleton between 2D Gaussian Splatting (GS) and NeRF backbones, with representation-specific adapters. At the core of the fusion, geometric depth gates decide which views may vote for a voxel. An ablation against plain projection voting shows that these gates account for almost all of the gain. The soft depth weighting of the 2D masks only slightly refines the result.
+Compared as complete systems on standard forward-facing and unbounded benchmarks at a common resolution, the GS instantiation attains segmentation quality competitive with optimization-based methods. It has the highest IoU on LLFF, and is the only method to reach this quality within the memory of a consumer GPU at standard resolution. Both instantiations run end-to-end about $1.7\times$ to $2.2\times$ faster than the optimization-based baselines. The fusion-kernel costs below $70$ms per update, and on a consumer GPU the interactive feedback takes well under a second per committed view. Segmentation evidence is gathered only from views the user selects and accepts. In our experiments, at most $16$ views were fused per session, against $19$ to $301$ training images per scene. Applied to a NeRF backbone, the same skeleton matches or exceeds optimization-based NeRF baselines, which suggests that the recipe transfers across the two representations we test. The code and configurations are available at https://github.com/ayush202/DivAS.</p>
+        </div>
+    </div>
+</div>
+
 <div class="displaycards touchup-date" id="event-QkVwGr7sRR">
     <div style="width:80%;margin:auto;">
         <a class="small-title" href="paper_pages/QkVwGr7sRR.html">Langevin Monte-Carlo Provably Learns Depth Two Neural Nets at Any Size and Data</a>
