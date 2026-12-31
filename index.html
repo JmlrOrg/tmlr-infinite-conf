@@ -608,6 +608,36 @@ scale.</p>
     </div>
 </div>
 
+<div class="displaycards touchup-date" id="event-8KlKdVsB6g">
+    <div style="width:80%;margin:auto;">
+        <a class="small-title" href="paper_pages/8KlKdVsB6g.html">The Hutchinson Trace Estimator is Topologically Blind: Variance Tax of Absent Graph Cycles</a>
+    </div>
+    <div class="type_display_name_minus_type"></div>
+    <div class="author-str">Maximilian Greß &middot; Jan Voges</div>
+    <div class="author-str higher"></div>
+    <div class="text-muted touchup-date-div" id="touchup-date-event-8KlKdVsB6g"></div>
+
+    <a href="paper_pages/8KlKdVsB6g.html">
+        <img src="https://img.youtube.com/vi/MUBaw_BAzjk/0.jpg" class="social-img-thumb rounded" alt="thumbnail"/>
+    </a>
+
+    <div class="abstract-section">
+        <div>
+            <a id="abstract-link-8KlKdVsB6g" class="abstract-link" data-toggle="collapse"
+               href="#collapse-event-abstract-8KlKdVsB6g" role="button"
+               aria-expanded="false" aria-controls="collapse-event-abstract-8KlKdVsB6g">
+                Abstract <i id="caret-8KlKdVsB6g" class="fas fa-caret-right"></i>
+            </a>
+        </div>
+    </div>
+
+    <div class="collapse" id="collapse-event-abstract-8KlKdVsB6g">
+        <div class="abstract-display">
+            <p>Contractive residual normalizing flows (e.g. i-ResNet) estimate the log-determinant of their Jacobian $\mathbf{J}$ through a stochastic power series, using the Hutchinson trace estimator at each term. We identify a source of avoidable noise in these models when applied to structural topologies: when an underlying graph does not contain cycles of a given length $k$, the corresponding trace of $\mathbf{J}^k$ is exactly zero, yet the Hutchinson estimator still induces variance from off-diagonal paths that is non-zero in general. We formalize this *variance tax*, proving that these structurally absent terms contribute no signal while injecting noise that scales with the off-diagonal mass of the Jacobian, and we show the effect can be removed by masking the affected terms. We verify the mechanism on two existing causal-discovery models (NODAGS-Flow and SCOUT), confirming that the first-order term is a structural zero throughout training and that masking it does not change the expectation of the gradient estimator. Empirically, masking reduces the variance of the log-determinant gradient estimator by roughly an order of magnitude without changing causal structure recovery, as measured by edge-recovery AUROC/AUPRC against ground-truth graphs on synthetic data, and NLL/MAE on Perturb-CITE-seq data. Our results show a concrete, quantifiable source of estimator noise in graph-structured flows and clarify its effect on structure learning.</p>
+        </div>
+    </div>
+</div>
+
 <div class="displaycards touchup-date" id="event-OKx9Vw9nZM">
     <div style="width:80%;margin:auto;">
         <a class="small-title" href="paper_pages/OKx9Vw9nZM.html">SAPIENT: Continual Test-time Adaptation via Lightweight plug-and-play Adapters</a>
